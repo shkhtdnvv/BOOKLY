@@ -209,3 +209,36 @@ h2 {
     background-color: #26372D;
     color: #F8F6F0;
 }
+
+.book-catalog {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 40px 8%;
+}
+
+.book-card {
+    background-color: #F3EFE4;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+.book-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: contain;
+}
+
+.book-card h3 {
+    font-family: Georgia, serif;
+    color: #26372D;
+}
+
+.book-card p {
+    color: #666666;
+}
+
+.book-card span {
+    color: #8A987B;
+    font-size: 13px;
+}
