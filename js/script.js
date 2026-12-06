@@ -45,7 +45,7 @@ const books = [
 {
     title: "The Little Prince",
     author: "Antoine de Saint-Exupéry",
-    genre: "Classics",
+    genre: "Fiction",
     image: "covers/little-prince.jpg",
     description: "A young prince travels between planets, meeting unusual characters and discovering meaningful lessons about friendship, love, and life."
 },
