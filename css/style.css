@@ -106,6 +106,10 @@ footer {
 
 .hero.content {
     flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
 }
 
 .hero-image {
@@ -115,6 +119,7 @@ footer {
 .hero-image img {
     width: 100%;
     max-width: 550px;
+    transform: translateX(175px);
     height: auto;
     object-fit: contain;
 }
@@ -495,6 +500,10 @@ h2 {
     /* HOME */
     .hero h2 {
         font-size: 32px;
+    }
+
+    .hero-image img {
+        max-width: 400px;
     }
 
     .hero-description {
