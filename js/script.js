@@ -14,13 +14,6 @@ const books = [
         description: "Why do people say yes? Explore the psychology behind persuasion and discover the hidden principles that influence our everyday decisions."
     },
     {
-        title: "The Witcher Saga",
-        author: "Andrzej Sapkowski",
-        genre: "Fantasy",
-        image: "covers/Witcher saga.JPG",
-        description: "Enter a world of monsters, magic, and difficult choices. Follow Geralt of Rivia through a dangerous journey where the line between good and evil is never clear."
-    },
-    {
         title: "Twenty Thousand Leagues Under the Sea",
         author: "Jules Verne",
         genre: "Classics",
