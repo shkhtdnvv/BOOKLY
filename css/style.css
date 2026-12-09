@@ -119,9 +119,9 @@ footer {
 .hero-image img {
     width: 100%;
     max-width: 550px;
-    transform: translateX(175px);
     height: auto;
     object-fit: contain;
+    transform: translateX(150px);
 }
 
 .hero-label {
@@ -388,7 +388,24 @@ h2 {
 }
 
 
-/* TABLETS */
+/* TABLETS AND SMALL WINDOWS */
+
+@media (max-width: 1000px) {
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 6%;
+    }
+
+    .hero h2 {
+        font-size: 40px;
+    }
+
+    .hero-image img {
+        max-width: 350px;
+        transform: translateX(-1px);
+    }
+}
 
 @media (max-width: 768px) {
 
